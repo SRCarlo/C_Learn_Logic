@@ -1,0 +1,4 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(531,5): warning MSB8028: The intermediate directory (x64\Debug\) contains files shared from another project (Topic 4 (Loop).vcxproj).  This can lead to incorrect clean and rebuild behavior.
+  LM_C4_ex10.c
+C:\Users\shubh\source\repos\LAB MANUAL\Topic 4 (Loop)\LM_C4_ex10.c(8,9): warning C4129: ' ': unrecognized character escape sequence
+  Topic 4 (Loop).vcxproj -> C:\Users\shubh\source\repos\LAB MANUAL\x64\Debug\Topic 4 (Loop 1).exe

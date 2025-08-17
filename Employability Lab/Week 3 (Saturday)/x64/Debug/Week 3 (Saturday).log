@@ -1,0 +1,17 @@
+﻿  Q2_2D_Array.c
+  Q2_2D_Array_Program.c
+  Generating Code...
+C:\Users\shubh\source\repos\Employability Lab\Week 3 (Saturday)\Q2_2D_Array.c(19,17): warning C4473: 'scanf_s' : not enough arguments passed for format string
+C:\Users\shubh\source\repos\Employability Lab\Week 3 (Saturday)\Q2_2D_Array.c(23,5): warning C4013: 'printNames' undefined; assuming extern returning int
+C:\Users\shubh\source\repos\Employability Lab\Week 3 (Saturday)\Q2_2D_Array.c(27,13): warning C4473: 'scanf_s' : not enough arguments passed for format string
+C:\Users\shubh\source\repos\Employability Lab\Week 3 (Saturday)\Q2_2D_Array.c(28,22): error C2063: 'searchName': not a function
+C:\Users\shubh\source\repos\Employability Lab\Week 3 (Saturday)\Q2_2D_Array.c(36,5): warning C4013: 'findMaxLengthName' undefined; assuming extern returning int
+C:\Users\shubh\source\repos\Employability Lab\Week 3 (Saturday)\Q2_2D_Array.c(38,5): warning C4013: 'sortAlphabetically' undefined; assuming extern returning int
+C:\Users\shubh\source\repos\Employability Lab\Week 3 (Saturday)\Q2_2D_Array.c(42,5): warning C4013: 'sortByNameLength' undefined; assuming extern returning int
+C:\Users\shubh\source\repos\Employability Lab\Week 3 (Saturday)\Q2_2D_Array_Program.c(28,22): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\shubh\source\repos\Employability Lab\Week 3 (Saturday)\Q2_2D_Array_Program.c(41,17): error C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\shubh\source\repos\Employability Lab\Week 3 (Saturday)\Q2_2D_Array_Program.c(42,17): error C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\shubh\source\repos\Employability Lab\Week 3 (Saturday)\Q2_2D_Array_Program.c(43,17): error C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\shubh\source\repos\Employability Lab\Week 3 (Saturday)\Q2_2D_Array_Program.c(55,17): error C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\shubh\source\repos\Employability Lab\Week 3 (Saturday)\Q2_2D_Array_Program.c(56,17): error C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\shubh\source\repos\Employability Lab\Week 3 (Saturday)\Q2_2D_Array_Program.c(57,17): error C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.

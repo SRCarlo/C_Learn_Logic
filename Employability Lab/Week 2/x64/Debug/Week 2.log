@@ -1,0 +1,4 @@
+﻿  Q5_SwapArray.c
+C:\Users\shubh\source\repos\Employability Lab\Week 2\Q5_SwapArray.c(36,19): error C2057: expected constant expression
+C:\Users\shubh\source\repos\Employability Lab\Week 2\Q5_SwapArray.c(36,16): error C2466: cannot allocate an array of constant size 0
+C:\Users\shubh\source\repos\Employability Lab\Week 2\Q5_SwapArray.c(36,9): error C2133: 'merged': unknown size

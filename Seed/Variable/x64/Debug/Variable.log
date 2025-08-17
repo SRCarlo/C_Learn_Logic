@@ -1,0 +1,4 @@
+﻿  Binary_Bitwise.c
+C:\Users\shubh\source\repos\Seed\Variable\Binary_Bitwise.c(4,30): warning C4554: '&': check operator precedence for possible error; use parentheses to clarify precedence
+C:\Users\shubh\source\repos\Seed\Variable\Binary_Bitwise.c(9,30): warning C4554: '|': check operator precedence for possible error; use parentheses to clarify precedence
+  Variable.vcxproj -> C:\Users\shubh\source\repos\Seed\x64\Debug\Operator.exe

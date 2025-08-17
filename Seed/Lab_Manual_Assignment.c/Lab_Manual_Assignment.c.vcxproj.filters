@@ -1,0 +1,109 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Manipulating.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LD_Q1_greater_than_only.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LD_Q2_divisible_by_5.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LD_Q3_leap-year_or_not.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LD_Q4_Reverse_number.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Armstrong_Number.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Seperate_&amp;_reverse_&amp;_Palindrone.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LMp1Ex2_Q1.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LMp1Ex2_Q2.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LMp1Ex2_Q3.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LMp1Ex2_Q4.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LMp1Ex2_Q5.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LB_Q1.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LB_Q2.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LB_Q3.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LB_Q4.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LMp1C2_Ex3.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LMp1C2_Ex4.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LMp1C2_Ex5.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DM_Q1.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DM_Q2.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DM_Q3.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LMp1C3_Ex8.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LMp1C3_Ex6a.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LMp1C3_Ex6b.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LMp1C3_Ex7.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Loop_1_Q1.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Loop_1_Q2.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Loop_1_Q3.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Loop_1_Q4.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

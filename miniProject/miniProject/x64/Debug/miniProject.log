@@ -1,0 +1,11 @@
+﻿  main.c
+C:\Users\shubh\source\repos\miniProject\main.c(14,5): warning C4013: 'gets' undefined; assuming extern returning int
+C:\Users\shubh\source\repos\miniProject\main.c(75,57): warning C4474: 'printf' : too many arguments passed for format string
+      C:\Users\shubh\source\repos\miniProject\main.c(75,57):
+      placeholders and their parameters expect 1 variadic arguments, but 2 were provided
+  
+C:\Users\shubh\source\repos\miniProject\main.c(78,88): warning C4474: 'printf' : too many arguments passed for format string
+      C:\Users\shubh\source\repos\miniProject\main.c(78,88):
+      placeholders and their parameters expect 1 variadic arguments, but 2 were provided
+  
+  miniProject.vcxproj -> C:\Users\shubh\source\repos\miniProject\x64\Debug\miniProject.exe

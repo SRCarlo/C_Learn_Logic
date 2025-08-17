@@ -1,0 +1,7 @@
+﻿  Ex7_3_Search.c
+C:\Users\shubh\source\repos\Chapter 2 - Strings\Ex7_3_Search.c(11,9): warning C4013: 'strcspn' undefined; assuming extern returning int
+C:\Users\shubh\source\repos\Chapter 2 - Strings\Ex7_3_Search.c(13,13): warning C4473: 'scanf_s' : not enough arguments passed for format string
+C:\Users\shubh\source\repos\Chapter 2 - Strings\Ex7_3_Search.c(14,20): warning C4013: 'xStrChr' undefined; assuming extern returning int
+C:\Users\shubh\source\repos\Chapter 2 - Strings\Ex7_3_Search.c(16,16): warning C4477: 'printf' : format string '%ld' requires an argument of type 'long', but variadic argument 2 has type '__int64'
+C:\Users\shubh\source\repos\Chapter 2 - Strings\Ex7_3_Search.c(14,11): warning C4047: 'initializing': 'char *' differs in levels of indirection from 'int'
+  Chapter 2 - Strings.vcxproj -> C:\Users\shubh\source\repos\Lab Manual 2\x64\Debug\Chapter 2 - Strings.exe

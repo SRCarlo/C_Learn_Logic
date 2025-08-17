@@ -1,0 +1,6 @@
+void calculate(int numerator, int denominator, int* p, int *q) {
+	// Quotient find....
+	*p = numerator / denominator;
+	// Remainder find...
+	*q = numerator % denominator;
+}

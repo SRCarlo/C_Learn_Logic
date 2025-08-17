@@ -1,0 +1,6 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(531,5): warning MSB8028: The intermediate directory (x64\Debug\) contains files shared from another project (Chapter 3 - 2D Array.vcxproj).  This can lead to incorrect clean and rebuild behavior.
+  demo.c
+C:\Users\shubh\source\repos\Lab Manual 2\Chapter 3 - 2D Array\demo.c(11,10): warning C4477: 'scanf_s' : format string '%d' requires an argument of type 'int *', but variadic argument 1 has type 'int (*)[2][3]'
+C:\Users\shubh\source\repos\Lab Manual 2\Chapter 3 - 2D Array\demo.c(13,10): warning C4477: 'scanf_s' : format string '%d' requires an argument of type 'int *', but variadic argument 1 has type 'int (*)[2][3]'
+C:\Users\shubh\source\repos\Lab Manual 2\Chapter 3 - 2D Array\demo.c(15,5): warning C4047: '=': 'int (*)[3]' differs in levels of indirection from 'int *'
+  Chapter 3 - 2D Array.vcxproj -> C:\Users\shubh\source\repos\Lab Manual 2\x64\Debug\Chapter 3 - 2D Array & Dynamic Memory Allocation.exe
